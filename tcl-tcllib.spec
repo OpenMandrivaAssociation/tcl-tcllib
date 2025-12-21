@@ -9,6 +9,11 @@ Group:		System/Libraries
 Url:		https://www.tcl.tk/software/tcllib/
 Source0:	https://core.tcl-lang.org/%{oname}/uv/%{oname}-%{version}.tar.xz
 Source100:	tcl-tcllib.rpmlintrc
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	tcl-devel
 BuildArch:	noarch
 
