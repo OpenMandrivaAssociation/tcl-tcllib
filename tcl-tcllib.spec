@@ -3,7 +3,7 @@
 Summary:	Collection of utility modules for Tcl
 Name:		tcl-%{oname}
 Version:	2.0
-Release:	1
+Release:	2
 License:	BSD
 Group:		System/Libraries
 Url:		https://www.tcl.tk/software/tcllib/
